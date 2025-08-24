@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Mga Reaksiyong Kimikal ng Pagkabigo sa Pag-ibig para Matapos Agad ang Pag-ibig sa Ex na may Ikatatlong Partido Kung Paano Bawiin ang Isang Tao</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .reaction-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .reaction-item {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            border: 2px solid transparent;
+        }
+
+        .reaction-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            border-color: #ff9a9e;
+        }
+
+        .emoji {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .number {
+            font-weight: bold;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .name {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .description {
+            font-size: 0.85rem;
+            color: #777;
+        }
+
+        .summary-section {
+            background: linear-gradient(45deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .summary-section:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .summary-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .speaking-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #ff9a9e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: none;
+            z-index: 1000;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+
+        @media (max-width: 600px) {
+            .reaction-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="speaking-indicator">🎤 Nagsasalita...</div>
+    
+    <div class="container">
+        <h1>10 Mga Reaksiyong Kimikal ng Pagkabigo sa Pag-ibig para Matapos Agad ang Pag-ibig sa Ex na may Ikatatlong Partido Kung Paano Bawiin ang Isang Tao</h1>
+        
+        <div class="reaction-list">
+            <!-- Reaksiyon Item -->
+            <div class="reaction-item" data-text="Denyal: Ang unang yugto kung saan tumutol ka na tanggapin ang katotohanan. Tulad ng isang kompuwestong kimikal na tumutol sa reaksiyon." data-voice="en-US-Wavenet-D">
+                <span class="emoji">🧪</span>
+                <div class="number">1.</div>
+                <div class="name">Denyal</div>
+                <div class="description">Tumutol sa realidad</div>
+            </div>
+
+            <div class="reaction-item" data-text="Galit: Ang nakapupukaw na emosyonal na reaksyon kung saan nagbubuo ang galit tulad ng isang sustansyang labile." data-voice="en-US-Wavenet-B">
+                <span class="emoji">🔥</span>
+                <div class="number">2.</div>
+                <div class="name">Galit</div>
+                <div class="description">Panahon ng emosyonal na pagsabog</div>
+            </div>
+
+            <div class="reaction-item" data-text="Pangangailangan: Pagsubok na makipagkasundo o gumawa ng mga kasunduan, tulad ng pagsubok na gamitin ang iba't ibang katalista upang baligtarin ang reaksiyon." data-voice="en-US-Wavenet-F">
+                <span class="emoji">💬</span>
+                <div class="number">3.</div>
+                <div class="name">Pangangailangan</div>
+                <div class="description">Mga pagsubok na magkasundo</div>
+            </div>
+
+            <div class="reaction-item" data-text="Depresyon: Ang mababang antas ng enerhiya kung saan nakatira ang emosyon tulad ng sedimento sa ilalim ng isang flask." data-voice="en-US-Wavenet-E">
+                <span class="emoji">😔</span>
+                <div class="number">4.</div>
+                <div class="name">Depresyon</div>
+                <div class="description">Mababang punto ng emosyon</div>
+            </div>
+
+            <div class="reaction-item" data-text="Pagtanggap: Sa wakas na tinatanggap ang sitwasyon, tulad ng isang matatag na produkto pagkatapos matapos ang reaksiyon." data-voice="en-US-Wavenet-A">
+                <span class="emoji">✅</span>
+                <div class="number">5.</div>
+                <div class="name">Pagtanggap</div>
+                <div class="description">Tinatanggap ang katotohanan</div>
+            </div>
+
+            <div class="reaction-item" data-text="Pagkalayo: Gradual na pag-iwan ng emosyon, tulad ng paghihiwalay ng mga kompuwesto sa pamamagitan ng distilasyon." data-voice="en-US-Wavenet-G">
+                <span class="emoji">🚀</span>
+                <div class="number">6.</div>
+                <div class="name">Pagkalayo</div>
+                <div class="description">Emosyonal na paghihiwalay</div>
+            </div>
+
+            <div class="reaction-item" data-text="Pag-aalaga sa Sarili: Pagtuon sa personal na kalusugan, tulad ng pagpunan ng lupa bago tanimin ang bagong binhi." data-voice="en-US-Wavenet-H">
+                <span class="emoji">💆‍♀️</span>
+                <div class="number">7.</div>
+                <div class="name">Pag-aalaga sa Sarili</div>
+                <div class="description">Pagtuon sa personal na pagpapahinga</div>
+            </div>
+
+            <div class="reaction-item" data-text="Bagong Simula: Tinatanggap ang bagong pasukan, tulad ng pagmamasid sa mga bagong produktong kemikal na nabuo pagkatapos mabasag ang lumang mga bond." data-voice="en-US-Wavenet-I">
+                <span class="emoji">🌱</span>
+                <div class="number">8.</div>
+                <div class="name">Bagong Simula</div>
+                <div class="description">Bagong oportunidad</div>
+            </div>
+
+            <div class="reaction-item" data-text="Pagpapatawad: Pag-alis ng galit, tulad ng pag-neutralisa ng mga toxin sa isang solusyon upang lumikha ng balanse." data-voice="en-US-Wavenet-J">
+                <span class="emoji">❤️</span>
+                <div class="number">9.</div>
+                <div class="name">Pagpapatawad</div>
+                <div class="description">Pag-alis ng negatibidad</div>
+            </div>
+
+            <div class="reaction-item" data-text="Paglilipat: Paggawa ng konkretong hakbang patungo sa paglago, tulad ng pagmamasid sa mga produkto ng isang matagumpay na reaksiyon." data-voice="en-US-Wavenet-K">
+                <span class="emoji">🏃‍♂️</span>
+                <div class="number">10.</div>
+                <div class="name">Paglilipat</div>
+                <div class="description">Progresibong aksyon</div>
+            </div>
+        </div>
+
+        <div class="summary-section" data-text="Isumaryo: Ang paglalakbay na ito sa pagkabigo sa pag-ibig ay sumusunod sa natural na pag-unlad, tulad ng mga reaksiyong kimikal. Mula sa denyal hanggang sa pagtanggap, bawat yugto ay may layunin sa proseso ng pagpapahinga. Tandaan na ang pagpapahinga ay tumatagal at ang pagmamahal sa sarili ay mahalaga upang lumago mas malakas kaysa dati.">
+            <div class="summary-title">📝 Isumaryo at Paglalakbay sa Pagpapahinga</div>
+            <div class="description">Iklik para marinig ang buong gabay sa pagpapahinga</div>
+        </div>
+    </div>
+
+    <script>
+        // Tingnan kung suportado ang speech synthesis
+        const synth = window.speechSynthesis;
+
+        function salitain(text, voiceName) {
+            if (!synth) {
+                alert('Hindi suportado ng iyong browser ang pag-salitang AI');
+                return;
+            }
+
+            // Itigil ang anumang pangkasalitang aktibidad
+            synth.cancel();
+
+            // Lumikha ng utos
+            const utos = new SpeechSynthesisUtterance(text);
+            
+            // Maghanap ng tiyak na boses
+            const mga_boses = synth.getVoices();
+            const napiling_boses = mga_boses.find(v => v.name === voiceName) || mga_boses[0];
+            utos.voice = napiling_boses;
+            
+            // Ikonfigura ang mga parameter ng pag-salita
+            utos.rate = 0.9;
+            utos.pitch = 1;
+            utos.volume = 1;
+
+            // Ipakita ang indikador ng pag-salita
+            document.querySelector('.speaking-indicator').style.display = 'block';
+            
+            // Simulan ang pag-salita
+            synth.speak(utos);
+
+            // Itago ang indikador kapag natapos
+            utos.onend = () => {
+                document.querySelector('.speaking-indicator').style.display = 'none';
+            };
+        }
+
+        // Idagdag ang mga event listener sa pag-click
+        document.querySelectorAll('.reaction-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const text = item.getAttribute('data-text');
+                const boses = item.getAttribute('data-voice');
+                salitain(text, boses);
+            });
+        });
+
+        // Handler para sa pag-click sa seksyon ng isumaryo
+        document.querySelector('.summary-section').addEventListener('click', () => {
+            const text = document.querySelector('.summary-section').getAttribute('data-text');
+            salitain(text, 'en-US-Wavenet-A'); // Default na boses para sa isumaryo
+        });
+
+        // Mag-load ng mga boses kapag handa na
+        if (synth.onvoiceschanged !== undefined) {
+            synth.onvoiceschanged = () => {
+                // Mga boses na naload
+            };
+        }
+    </script>
+</body>
+</html>
